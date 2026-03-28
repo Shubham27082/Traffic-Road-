@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Smart Traffic",
+    "slug": "traffic-routing-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.smarttraffic.routing",
+      "adaptiveIcon": { "backgroundColor": "#0a0f1e" }
+    },
+    "platforms": ["android"]
+  }
+}
